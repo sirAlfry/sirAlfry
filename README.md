@@ -25,7 +25,7 @@
 
 ## 🕹️ PLAYER 1 — chi sono
 
-Sono uno sviluppatore con **due anime**: di giorno costruisco software **enterprise in .NET**, di notte creo **mondi 3D, giochi ed esperienze XR**. Mi piace stare proprio lì, nel punto in cui l'architettura software incontra il gameplay e la pipeline 3D incontra il codice.
+Sono uno sviluppatore con **due anime**: di giorno costruisco software **enterprise in .NET**, di notte creo **mondi 3D e giochi**. Mi piace stare proprio lì, nel punto in cui l'architettura software incontra il gameplay e la pipeline 3D incontra il codice.
 
 ```csharp
 public sealed record Developer
@@ -34,14 +34,14 @@ public sealed record Developer
     public string   Role     => "Full-Stack Developer @ VALVES S.r.l.";
     public string[] Studying => ["Laurea Magistrale in Informatica — UniTo",
                                  "percorso Immagini, Visione e Realtà Virtuale"];
-    public string[] Focus    => [".NET 9/10", "Blazor", "SignalR", "Game Dev", "AR / VR / XR"];
+    public string[] Focus    => [".NET 9/10", "Blazor", "SignalR", "Game Dev", "3D"];
     public string[] Hobby    => ["low poly", "chiptune", "sale giochi anni '80", "divulgazione tech"];
     public string   Motto    => "Il codice enterprise può anche divertirsi.";
 }
 ```
 
 - 🏢 Sviluppo **moduli gestionali** con **.NET 9/10, Blazor e DevExpress**
-- ⚡ Curo un'infrastruttura **real-time con SignalR** che fa dialogare le app web e SaaS aziendali
+- ⚡ Contribuisco all'infrastruttura **real-time con SignalR** che fa dialogare le app web e SaaS aziendali
 - 🔄 Lavoro in un contesto di **migrazione**: VALVES sta portando i suoi gestionali da **Visual FoxPro** a **.NET, Blazor e DevExpress**
 - 🎮 Ho un **Master in Game Design & Development**: modellazione e rigging in Blender, gameplay in Unreal e Unity
 - 📲 Racconto programmazione e informatica su Instagram: [**@sir_alfry**](https://www.instagram.com/sir_alfry)
@@ -82,7 +82,7 @@ public sealed record Developer
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,visualstudio,vscode&perline=7" alt="DevOps"/>
 </p>
 
-<p align="center"><b>🎮 Game dev, 3D & XR</b></p>
+<p align="center"><b>🎮 Game dev & 3D</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unity,unreal,blender&perline=3" alt="Game engine"/>
   <br/>
@@ -125,13 +125,13 @@ public sealed record Developer
 
 | Progetto | Cos'è | Stack |
 | --- | --- | --- |
-| 🕹️ **[Retro Arcade Collection](https://github.com/sirAlfry/retro-arcade-collection-phaser)** | 9 classici arcade in un launcher synthwave, chiptune sintetizzata al volo, AI Minimax + Alpha-Beta imbattibile, PWA giocabile offline anche da smartphone | JavaScript · Phaser 4 · Web Audio |
+| 🕹️ **[Retro Arcade Collection](https://github.com/sirAlfry/retro-arcade-collection-phaser)** | 9 classici arcade in un launcher synthwave, chiptune sintetizzata al volo, AI Minimax + Alpha-Beta imbattibile a Tris, PWA giocabile offline anche da smartphone | JavaScript · Phaser 4 · Web Audio |
 | 🐍 **[Retro Arcade (Python)](https://github.com/sirAlfry/retro-arcade-collection)** | L'edizione originale desktop, con motore AI condiviso e test automatici | Python · Pygame |
-| 🧊 **[Retro Arcade (Unity)](https://github.com/sirAlfry/retro-arcade-collection-unity)** | La stessa collezione portata in Unity | C# · Unity |
+| 🧊 **[Retro Arcade (Unity)](https://github.com/sirAlfry/retro-arcade-collection-unity)** | La stessa collezione portata in Unity 6: logica C# separata dal motore grafico, 110 test NUnit e CI con GitHub Actions | C# · Unity 6 · NUnit |
 | 🌸 **[Japanese Garden](https://github.com/sirAlfry/Japanese-Garden)** | Giardino low poly del periodo Edo esplorabile in prima persona, UV riscritte via script Python/bmesh, audio 100% originale | Unity 6 · URP · Blender · C# |
 | 🎒 **[Inventory System](https://github.com/sirAlfry/Inventory)** | Inventario in prima persona con drag & drop, item come ScriptableObject, Observer e Open/Closed | Unity 6 · C# · Input System |
 | 🌍 **[Il prezzo invisibile del prompt](https://github.com/sirAlfry/il-prezzo-invisibile-del-prompt)** | Opera audiovisiva interattiva sull'impatto ambientale dell'IA: energia, acqua e CO₂ di ogni prompt | Processing · dati CSV |
-| 🌫️ **[Single Image Dehazing](https://github.com/sirAlfry/dehazing-project)** | Rimozione della nebbia da una singola foto con **Dark Channel Prior** e **Guided Filter** scritto da zero, valutata con PSNR/SSIM su 5 benchmark (1.130 immagini, fino a +7,8 dB) e report generato in automatico — progetto ELIVA, UniTo | Python · OpenCV · NumPy · Docker |
+| 🌫️ **[Single Image Dehazing](https://github.com/sirAlfry/dehazing-project)** | Rimozione della nebbia da una singola foto con **Dark Channel Prior** e **Guided Filter** scritto da zero, valutata con PSNR/SSIM su 5 benchmark (1.130 immagini, +7,8 dB di PSNR medio su SOTS indoor) e report generato in automatico — progetto ELIVA, UniTo | Python · OpenCV · NumPy · Docker |
 | 🧠 **[A\* to Wumpus](https://github.com/sirAlfry/astar-to-wumpus)** | Dal labirinto alla caverna: A\* e IDA\* in Prolog su labirinti e puzzle dell'8, calendario di un torneo in ASP e tre agenti CLIPS a certainty factors per il mondo del Wumpus (premio medio da 24 a 58,5 su 100 mappe, 0% di morti) — progetto di IA e Laboratorio, UniTo | Prolog · Clingo · CLIPS · Python |
 
 <p align="center">
@@ -156,7 +156,7 @@ public sealed record Developer
 ## 🕹️ CONTINUE? 10… 9… 8…
 
 <p align="center">
-  <b>Ti va di collaborare o fare due chiacchiere su .NET, game dev o XR?</b><br/>
+  <b>Ti va di collaborare o fare due chiacchiere su .NET, game dev o 3D?</b><br/>
   Scrivimi su <a href="https://www.linkedin.com/in/alfredo-de-donno-46b178210">LinkedIn</a> oppure lascia una ⭐ a un progetto: ogni stella è un gettone in più.
 </p>
 
