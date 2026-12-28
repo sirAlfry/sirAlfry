@@ -17,7 +17,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/📍_Scorrano_(LE)-Puglia-0d0221?style=flat-square" alt="Posizione"/>
   <img src="https://img.shields.io/badge/🗣️_Lingue-IT_madrelingua_·_EN_B2-0d0221?style=flat-square" alt="Lingue"/>
-  <img src="https://img.shields.io/badge/💼_Disponibile_per-nuove_sfide-f72585?style=flat-square" alt="Disponibile"/>
+  <img src="https://img.shields.io/badge/🤝_Aperto_a-collaborazioni-f72585?style=flat-square" alt="Aperto a collaborazioni"/>
   <img src="https://komarev.com/ghpvc/?username=sirAlfry&label=visitatori&color=7209b7&style=flat-square" alt="Visite"/>
 </p>
 
