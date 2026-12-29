@@ -18,10 +18,11 @@
   <img src="https://img.shields.io/badge/📍_Scorrano_(LE)-Puglia-0d0221?style=flat-square" alt="Posizione"/>
   <img src="https://img.shields.io/badge/🗣️_Lingue-IT_madrelingua_·_EN_B2-0d0221?style=flat-square" alt="Lingue"/>
   <img src="https://img.shields.io/badge/🤝_Aperto_a-collaborazioni-f72585?style=flat-square" alt="Aperto a collaborazioni"/>
-  <img src="https://komarev.com/ghpvc/?username=sirAlfry&label=visitatori&color=7209b7&style=flat-square" alt="Visite"/>
 </p>
 
 ---
+
+> 🇬🇧 **In short:** Full-Stack .NET Developer at VALVES by day, game and 3D developer by night. I work with C#, Blazor and SignalR, and make games and 3D scenes with Unity, Unreal Engine and Blender. MSc student in Computer Science at the University of Turin. Open to collaborations and freelance projects.
 
 ## 🕹️ PLAYER 1 — chi sono
 
@@ -31,7 +32,7 @@ Sono uno sviluppatore con **due anime**: di giorno costruisco software **enterpr
 public sealed record Developer
 {
     public string   Name     => "Alfredo De Donno";
-    public string   Role     => "Full-Stack Developer @ VALVES S.r.l.";
+    public string   Role     => "Full-Stack .NET Developer @ VALVES S.r.l.";
     public string[] Studying => ["Laurea Magistrale in Informatica — UniTo",
                                  "percorso Immagini, Visione e Realtà Virtuale"];
     public string[] Focus    => [".NET 9/10", "Blazor", "SignalR", "Game Dev", "3D"];
@@ -52,7 +53,7 @@ public sealed record Developer
 
 | 📅 | Livello | Dove |
 | --- | --- | --- |
-| **2025 → oggi** | 💼 **Full-Stack Developer** — .NET 9/10, Blazor, DevExpress, SignalR, FoxPro | VALVES S.r.l. |
+| **2025 → oggi** | 💼 **Full-Stack .NET Developer** — .NET 9/10, Blazor, DevExpress, SignalR, FoxPro | VALVES S.r.l. |
 | 2025 | 🎓 Stage Full-Stack, concluso con **assunzione** | VALVES S.r.l. |
 | 2024 – 2025 | 🎮 **Master in Game Design & Development** — Blender, Unreal Engine, pipeline 3D | Click Academy |
 | 2021 → in corso | 🧠 **Laurea Magistrale in Informatica** — Immagini, Visione e Realtà Virtuale | Università di Torino |
